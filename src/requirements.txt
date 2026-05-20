@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+chromadb
+openai
+tiktoken
+python-dotenv
+pandas
+plotly
+langgraph
+httpx
+pypdf
+pdfminer.six
+sentence-transformers

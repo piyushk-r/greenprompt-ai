@@ -1,0 +1,20 @@
+[
+    {
+        "prompt": "hi how are you",
+        "response": "Hi! I'm doing well, thanks for asking! As an AI, I don't experience feelings like humans do, but I'm operating smoothly and ready to chat. \ud83d\ude0a\n\nHow are *you* doing today?",
+        "model": "gemma3:12b",
+        "tokens": 45,
+        "carbon": 5.625,
+        "latency": 134.22,
+        "region": "India"
+    },
+    {
+        "prompt": "what is apple\n",
+        "response": "Okay, let's break down what \"Apple\" is. It has several meanings, but the most common one is the **technology company**. Here's a comprehensive look:\n\n**1. Apple Inc. (The Technology Company - This is what most people mean)**\n\n*   **What they do:** Apple Inc. is a multinational technology company headquartered in Cupertino, California. They design, develop, and sell consumer electronics, computer software, and online services.\n*   **Key Products:**\n    *   **iPhone:** Smartphones\n    *   **iPad:** Tablets\n    *   **Mac:** Desktop and laptop computers (iMac, MacBook Air, MacBook Pro)\n    *   **Apple Watch:** Smartwatches\n    *   **AirPods:** Wireless earbuds\n    *   **Apple TV:** Digital media player\n    *   **Software:** macOS (operating system for Macs), iOS (operating system for iPhones and iPads), watchOS (for Apple Watch), iCloud (cloud storage and services), Final Cut Pro (video editing), Logic Pro (music production), Pages, Numbers, Keynote (productivity suite)\n    *   **Services:** Apple Music (music streaming), Apple TV+ (video streaming), Apple Arcade (gaming), Apple Pay (payment system), App Store (digital distribution platform)\n*   **History:** Founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne.  It's one of the world's most valuable companies.\n*   **Symbol:** The Apple logo (a bitten apple) is one of the most recognizable brand symbols globally.\n\n**2. The Fruit - An Apple (the fruit)**\n\n*   **What it is:** An apple is a round, edible fruit produced by an apple tree (Malus domestica).\n*   **Characteristics:** They come in various colors (red, green, yellow), sizes, and flavors.  They're a good source of fiber and vitamins.\n*   **Common Varieties:**  Granny Smith, Fuji, Gala, Honeycrisp, Red Delicious, etc.\n*   **Cultural Significance:** Apples have a lot of symbolism in mythology, folklore, and literature (e.g., Adam and Eve, Snow White).\n\n**3. Other Less Common Meanings**\n\n*   **Apple (as a nickname):**  Sometimes, \"Apple\" can be a nickname for someone whose name starts with \"A.\"\n*   **Apple (historical):**  Historically, \"apple\" was a general term for any round fruit.\n\n\n\n**To help me give you a more specific answer, could you tell me:**\n\n*   What made you ask about \"Apple\"?  (Are you thinking about the company, the fruit, or something else?)",
+        "model": "gemma3:12b",
+        "tokens": 579,
+        "carbon": 72.375,
+        "latency": 154.44,
+        "region": "India"
+    }
+]
